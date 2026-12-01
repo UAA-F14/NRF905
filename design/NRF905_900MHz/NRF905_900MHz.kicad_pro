@@ -178,7 +178,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -190,7 +189,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -202,7 +200,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -575,8 +572,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": [
       {
         "netclass": "ANT50",
@@ -817,7 +814,7 @@
         "uuid": "ab6a3136-f52e-4972-9074-57064f23c351"
       }
     ],
-    "used_designators": "#FLG1-5,#PWR1-35,AE1-2,C1-26,D1,J1-9,L1-6,R1-8,R10-11,SW1-20,SW22-24,SW26-28,TP1-4,U1-3,X2,Y1",
+    "used_designators": "#FLG1-5,#PWR1-35,Y1,AE1-2,C1-26,D1,J1-9,L1-6,R1-8,R10-11,TP1-4,SW1-20,SW22-24,SW26-28,U1-3,X2",
     "variants": [
       {
         "name": "433 MHz"
